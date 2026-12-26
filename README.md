@@ -111,15 +111,6 @@ A personal portfolio website created to present my profile, skills, and projects
   <img src="https://streak-stats.demolab.com?user=muhammadayyoobshaik&hide_border=true" alt="GitHub contribution streak" />
 </div>
 
-## 🤝 Connect With Me
-
-<div align="center">
-  <a href="mailto:shaikmuhammadayyoob@gmail.com"><img src="https://img.shields.io/badge/Email-Send%20a%20Message-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/muhammadayyoobshaik"><img src="https://img.shields.io/badge/LinkedIn-Muhammad%20Ayyoob%20Shaik-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/muhammadayyoobshaik"><img src="https://img.shields.io/badge/GitHub-muhammadayyoobshaik-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://ayyoobportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-6C5CE7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-</div>
-
 <div align="center">
   <br />
   <i>“Keep learning, keep building, and turn ideas into meaningful solutions.”</i>
